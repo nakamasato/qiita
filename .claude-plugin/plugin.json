@@ -1,0 +1,10 @@
+{
+  "name": "qiita",
+  "description": "過去に書いた Qiita 記事を検索・参照し、新しい記事を書くときに関連記事を提示する",
+  "version": "0.1.0",
+  "author": {
+    "name": "nakamasato"
+  },
+  "repository": "https://github.com/nakamasato/qiita",
+  "license": "MIT"
+}

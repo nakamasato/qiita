@@ -1,0 +1,13 @@
+{
+  "name": "nakamasato-qiita",
+  "owner": {
+    "name": "nakamasato"
+  },
+  "plugins": [
+    {
+      "name": "qiita",
+      "source": "./",
+      "description": "過去の Qiita 記事の検索・関連記事の取得"
+    }
+  ]
+}

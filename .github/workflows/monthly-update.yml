@@ -21,6 +21,8 @@ jobs:
         run: |
           chmod +x update.sh
           ./update.sh
+          chmod +x stats.sh
+          ./stats.sh
 
       - name: Check for changes
         id: check_changes
